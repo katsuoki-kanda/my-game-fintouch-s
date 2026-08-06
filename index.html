@@ -181,7 +181,7 @@
                 timerEl.innerText = timeLeft;
                 if (timeLeft <= 0) {
                     gameActive = false;
-                    msgEl.innerText = "終了！";
+                    msgEl.innerText = "終了！手をあげてプレイ";
                     speak("スコアは" + score + "点です。");
                 }
             }, 1000);
